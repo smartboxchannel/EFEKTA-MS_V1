@@ -10,3 +10,5 @@
 Описание MS_V1_B: http://efektalab.com/MS_V1_B/
 
 ![EFEKTA MS V1](https://raw.githubusercontent.com/smartboxchannel/EFEKTA-MS_V1/refs/heads/main/Images/11.png)
+
+![EFEKTA MS V1](https://raw.githubusercontent.com/smartboxchannel/EFEKTA-MS_V1/refs/heads/main/Images/14.jpg)
